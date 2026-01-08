@@ -1,0 +1,9 @@
+
+{
+  "name": "Urban Mart Elite",
+  "description": "A premium, production-ready MERN-inspired e-commerce platform with a clean light theme, advanced admin dashboard, AI-powered shopping assistant, and full checkout flow.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
